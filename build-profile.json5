@@ -1,0 +1,57 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\Ronin\\.ohos\\config\\default_githubcppHttp_z3uXmv1LVLYqOLmFG2HNaswIagmUoCRwKlQ0PcYfOz8=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001A97721B4F3F85DF13AD92C32B961BD50C134922A168BFE16848EA98D6DBB514D633DD91A3E5E1",
+          "profile": "C:\\Users\\Ronin\\.ohos\\config\\default_githubcppHttp_z3uXmv1LVLYqOLmFG2HNaswIagmUoCRwKlQ0PcYfOz8=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\Ronin\\.ohos\\config\\default_githubcppHttp_z3uXmv1LVLYqOLmFG2HNaswIagmUoCRwKlQ0PcYfOz8=.p12",
+          "storePassword": "0000001A23706E747CCDA38604724A38BF04C8581625E5F0F1024E08A92ACBCCADC0EA087A14B9C4959C"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "5.1.1(19)",
+        "compatibleSdkVersion": "5.0.4(16)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "nativeCompiler": "BiSheng",
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
